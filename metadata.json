@@ -1,0 +1,6 @@
+{
+  "name": "QC Investigations Dashboard",
+  "description": "GMP-compliant read-only OOS and OOT QC investigations dashboard for Encube Ethicals, synced live from SharePoint via Microsoft Graph.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
